@@ -4,7 +4,7 @@
   "Timer": "UP",
   "Timer_Gap": 1.22
  },
- "generated": "2026-12-26 00:50",
+ "generated": "2026-12-29 04:53",
  "results": [
   {
    "name": "ASK Automotive",
@@ -3331,7 +3331,7 @@
    "name": "Maharashtra Scooters",
    "sector": "Financial Services",
    "universe": "microcap250",
-   "error": "Only 2 bars (need 40+)"
+   "error": "Only 3 bars (need 40+)"
   },
   {
    "name": "Maharashtra Seamless",
